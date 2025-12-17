@@ -22,3 +22,6 @@ The application fetches meme templates from an external API, allows users to gen
 - **CSS**
 - **Imgflip Meme API**
 
+## 📸 ScreenShot
+
+<img width="998" height="819" alt="image" src="https://github.com/user-attachments/assets/e67a643c-bf06-45f5-9ab1-c9cc42601b8f" />
